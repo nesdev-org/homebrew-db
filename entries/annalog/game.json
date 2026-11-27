@@ -1,0 +1,60 @@
+{
+    "$schema": "https://raw.githubusercontent.com/gbdev/database/refs/heads/master/schemas/game-schema-d5.json",
+    "slug": "annalog",
+    "title": "Annalog",
+    "developer": [
+        {
+            "name": "Matthew Steele",
+            "link": "https://mdsteele.games/",
+            "role": "design, programming, music"
+        },
+        {
+            "name": "Jon Moran",
+            "role": "music"
+        },
+        {
+            "name": "The Retro Room",
+            "link": "https://theretroroomgames.com/",
+            "role": "publisher"
+        }
+    ],
+    "platform": "NES",
+    "typetag": "game",
+    "date": "2026",
+    "description": "A Metroidvania for the NES with programming puzzles. Anna explores the ruins of a fallen high-tech civilization buried under her village, and reprograms the abandoned machines she finds (elevators, cranes, weapons) to get through. Puzzles are open-ended and can be solved in many ways; no coding experience is needed, as the game introduces new programming commands one at a time as you explore.\n\nThe world has thirteen regions, each with its own music, and eight bosses. There is an in-game minimap, the game saves automatically at doors, passages and machine consoles, and the story has three endings. It is written in about 120,000 lines of 6502 assembly by a solo developer over four years. A physical edition is published by The Retro Room.\n\nControls: the D-Pad moves Anna and lets her look up or down, A jumps, B uses devices, picks up items, enters doors, reads signs and talks to characters, Select hides or shows the HUD of the last machine console used, and Start pauses and opens the minimap.",
+    "tags": [
+        "adventure",
+        "metroidvania",
+        "puzzle",
+        "open-source"
+    ],
+    "website": [
+        "https://mdsteele.games/annalog/",
+        "https://mdsteele.itch.io/annalog"
+    ],
+    "repository": "https://github.com/mdsteele/annalog",
+    "physical-release": "https://theretroroomgames.com/products/annalog",
+    "video": "https://www.youtube.com/watch?v=-_pHC2msErI",
+    "gameLicense": "GPL-3.0-or-later",
+    "files": [
+        {
+            "filename": "annalog.nes",
+            "playable": true,
+            "default": true,
+            "version": "1.0.0"
+        },
+        {
+            "filename": "annalog-manual.pdf",
+            "type": "manual",
+            "playable": false
+        }
+    ],
+    "screenshots": [
+        "screenshot1.png",
+        "screenshot2.png",
+        "screenshot4.png",
+        "screenshot6.png",
+        "screenshot9.png"
+    ],
+    "ai_disclosure": false
+}
