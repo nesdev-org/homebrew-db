@@ -1,0 +1,42 @@
+{
+    "$schema": "https://raw.githubusercontent.com/gbdev/database/refs/heads/master/schemas/game-schema-d5.json",
+    "slug": "ar3na-circuit",
+    "title": "AR3NA Circuit",
+    "developer": {
+        "name": "Drunk Yeti Studio",
+        "link": "https://www.drunkyetistudio.com/"
+    },
+    "platform": "NES",
+    "typetag": "game",
+    "date": "2026-12",
+    "description": "An arena shooter with 16 rings across four colour zones. You dodge enemy sparks, fire in four directions and clear each ring of opponents, with a warden to beat every fourth ring. A limited pulse clears enemy shots and hits nearby opponents. There are two difficulty settings, Normal and Expert, and a ring can be retried after losing the last heart.\n\nControls: the D-pad moves and aims, holding A fires, and B uses a pulse. Select changes the difficulty on the title screen. Start begins, pauses and resumes the game. After a loss, Start retries the ring and Select returns to the title screen.",
+    "tags": [
+        "action",
+        "arcade",
+        "arena",
+        "shooter"
+    ],
+    "website": [
+        "https://www.drunkyetistudio.com/roms/#nes",
+        "https://www.drunkyetistudio.com/roms/play-nes/"
+    ],
+    "video": "https://www.drunkyetistudio.com/roms/media/nes.mp4",
+    "files": [
+        {
+            "filename": "ar3na-circuit.nes",
+            "playable": true,
+            "default": true
+        }
+    ],
+    "screenshots": [
+        "nes-2.png",
+        "nes-3.png",
+        "nes-1.png",
+        "nes-4.png"
+    ],
+    "ai_disclosure": {
+        "code": "generated",
+        "assets": "generated",
+        "toolchain": true
+    }
+}
